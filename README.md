@@ -18,16 +18,7 @@ Welcome to CryptoHub, a cryptocurrency tracker app built using React JS, Materia
 - **Coin Gecko API**: A cryptocurrency data platform providing comprehensive market data, including prices, volumes, and market caps.
 - 
 ## Demo:
-- [Website Live:  CryptoHub React App ](https://0012pankaj.github.io/Cryptohub-React-Project/) 
+- [Mahak Agrawal GitHub Profile](https://github.com/mahakagrawal2308-boop)
 
-
-## Screenshots
-
-
-<img width="600" alt="z1" src="https://github.com/0012pankaj/Cryptohub-React-Project/assets/103897354/bca1aa0e-34c0-465d-b6df-13ef653ef5ad">
-
-<img width="600" alt="z2" src="https://github.com/0012pankaj/Cryptohub-React-Project/assets/103897354/95ae4a29-4bfd-4892-972b-bad83e0ddaae">
-
-
-
-<img width="600" alt="z4" src="https://github.com/0012pankaj/Cryptohub-React-Project/assets/103897354/3c6539fe-8617-42ea-b4f2-32cb7060c056">
+## Contributor:
+- Mahak Agrawal - Developer
